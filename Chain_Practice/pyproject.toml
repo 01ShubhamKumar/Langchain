@@ -1,0 +1,27 @@
+[project]
+name = "langchain-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shubham Kumar", email = "ershubhamkumar06@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai>=3.9.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.0.0",
+    "langchain-core>=1.9.4",
+    "langchain-google-genai>=4.6.0",
+    "langchain-openai>=1.8.9",
+    "openai>=3.68.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+langchain-practice = "langchain_practice:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
