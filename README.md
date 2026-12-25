@@ -39,3 +39,8 @@ CH-3: Agents & Database Integration
 2_React_DB_Agent.ipynb: Using agents with a database.
 init_db.py: Script to initialize a sample sales database.
 SalesDB/: Contains the SQLite database file after initialization.
+
+
+## ReAct Agent Architecture
+
+![ReAct Agent](./CH-3/react-agent.webp)
