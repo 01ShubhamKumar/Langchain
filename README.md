@@ -42,5 +42,4 @@ SalesDB/: Contains the SQLite database file after initialization.
 
 
 ## ReAct Agent Architecture
-
-![ReAct Agent](./CH-3/react-agent.webp)
+![ReAct Agent](./Chain_Practice/CH-3/react-agent.webp)
